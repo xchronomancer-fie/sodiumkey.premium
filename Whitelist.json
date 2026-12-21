@@ -1,1 +1,17 @@
-
+{
+  "package": "app.pbmobile.nativo",
+  "version": "1.0.39", [
+    {
+      "name": "Buyer 1",
+      "tier": "PREMIUM",
+      "Idpb": "Sodium123",
+      "expires": "2026-12-22"
+    },
+    {
+      "name": "Buyer 2",
+      "tier": "LIFETIME",
+      "Idpb": "Buyer456",
+      "expires": null
+    }
+  ]
+}
