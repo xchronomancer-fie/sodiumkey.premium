@@ -3,10 +3,10 @@
   "version": "1.0.39",
   "keys": [
     {
-      "key": "sodium x 12345678910",
+      "key": "sodium x",
       "name": "Buyer 1",
       "tier": "PREMIUM",
-      "hwid": "sodium_masukkan_hwid_buyer1_di_sini",
+      "hwid": "sodium_db64339f56b601413ba66e3bd22d7c5d",
       "expires": "2026-12-22"
     },
     {
