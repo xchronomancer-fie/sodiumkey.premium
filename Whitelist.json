@@ -6,14 +6,14 @@
       "key": "sodium x 12345678910",
       "name": "Buyer 1",
       "tier": "PREMIUM",
-      "Idpb": "Sodium123",
+      "hwid": "sodium_masukkan_hwid_buyer1_di_sini",
       "expires": "2026-12-22"
     },
     {
-      "key": "Sodium123456",
+      "key": "",
       "name": "Buyer 2",
       "tier": "LIFETIME",
-      "Idpb": "Buyer456",
+      "hwid": "sodium_masukkan_hwid_buyer2_di_sini",
       "expires": null
     }
   ]
