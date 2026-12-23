@@ -1,22 +1,27 @@
 {
-  "package": "app.pbmobile.nativo",
-  "version": "1.0.39",
-  "keys": [
+  "whitelist": [
     {
-      "key": "sodium x",
-      "name": "Buyer 1",
-      "tier": "PREMIUM",
-      "hwid": "sodium_db64339f56b601413ba66e3bd22d7c5d",
+      "hwid": "sodium_a1b2c3d4e5f67890a1b2c3d4e5f67890",
+      "key": "WAVE-XXXX-YYYY",
       "status": true,
-      "expires": "2026-12-22"
+      "expires": "2026-12-31",
+      "tier": "PREMIUM",
+      "name": "Buyer 1"
     },
     {
-      "key": "sodium universal",
-      "name": "Buyer 2",
-      "tier": "LIFETIME",
-      "hwid": null,
+      "hwid": "sodium_1234567890abcdef1234567890abcdef",
+      "key": "LIFETIME-ABC",
       "status": true,
-      "expires": null
+      "expires": null,
+      "tier": "LIFETIME",
+      "name": "Buyer 2"
+    },
+    {
+      "key": "UNIVERSAL-KEY-001",
+      "status": true,
+      "expires": "2025-06-01",
+      "tier": "PREMIUM",
+      "name": "Universal Key User"
     }
   ]
 }
