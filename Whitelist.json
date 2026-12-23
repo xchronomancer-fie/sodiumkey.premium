@@ -7,15 +7,15 @@
       "name": "Buyer 1",
       "tier": "PREMIUM",
       "hwid": "sodium_db64339f56b601413ba66e3bd22d7c5d",
-      "status": true
+      "status": true,
       "expires": "2026-12-22"
     },
     {
-      "key": "",
+      "key": "sodium universal",
       "name": "Buyer 2",
       "tier": "LIFETIME",
-      "hwid": "sodium_masukkan_hwid_buyer2_di_sini",
-      "status": true
+      "hwid": null,
+      "status": true,
       "expires": null
     }
   ]
