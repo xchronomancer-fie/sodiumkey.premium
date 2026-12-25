@@ -19,9 +19,9 @@
       "name": "Buyer 2"
     },
     {
-      "key": "Sodium here",
+      "key": "123",
       "status": true,
-      "expires": "2026-12-25",
+      "expires": "2026-12-28",
       "tier": "PREMIUM",
       "name": "Universal Key User"
     }
