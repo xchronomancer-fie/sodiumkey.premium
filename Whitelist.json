@@ -1,5 +1,5 @@
 {
-  "kill_switch": true,
+  "kill_switch": false,
   "kill_message": "Aplikasi sedang maintenance. Coba lagi nanti atau hubungi owner.",
   "whitelist": [
     {
