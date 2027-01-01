@@ -35,7 +35,7 @@
       "name": "X1xSexy"
     },
     {
-      "hwid": "sodium_e197c14baf2eee2b646e45fa4633bb17",
+      "hwid": "sodium_65f741e16306e8bbe5d59fc4bbf7c771",
       "key": "premium_bdb000058610496f83d115708e6186ed",
       "status": true,
       "expires": "2027-01-31",
@@ -49,6 +49,14 @@
       "expires": "2027-01-11",
       "tier": "PREMIUM",
       "name": "ken"
+    },
+    {
+      "hwid": "sodium_da9e304a11658c815b33c904d8f795b1",
+      "key": "free",
+      "status": true,
+      "expires": "2027-01-02",
+      "tier": "PREMIUM",
+      "name": "Free"
     },
     {
       "key": "SOD",
