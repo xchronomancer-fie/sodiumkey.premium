@@ -11,12 +11,12 @@
       "name": "ZXYROO"
     },
     {
-      "hwid": "sodium_1234567890abcdef1234567890abcdef",
+      "hwid": "sodium_2929c4edf0a63d5645e15b670dd1970f",
       "key": "LIFETIME-ABC",
       "status": true,
-      "expires": null,
-      "tier": "LIFETIME",
-      "name": "Buyer 2"
+      "expires": "2027-01-31",
+      "tier": "PREMIUM",
+      "name": "Fahri - Kasbon"
     },
     {
       "key": "trial_6d100c8561034377b46d034255a3c885",
