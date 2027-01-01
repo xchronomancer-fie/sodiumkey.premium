@@ -3,12 +3,12 @@
   "kill_message": "Server PB sedang maintenance. Coba lagi nanti atau hubungi owner.",
   "whitelist": [
     {
-      "hwid": "sodium_a1b2c3d4e5f67890a1b2c3d4e5f67890",
-      "key": "WAVE-XXXX-YYYY",
+      "hwid": "sodium_15b36b56b5723676f8287d8882a64a1d",
+      "key": "premium_3b30271f3d0a49c4a0a72e3480812098",
       "status": true,
-      "expires": "2026-12-31",
+      "expires": "2027-01-03",
       "tier": "PREMIUM",
-      "name": "Buyer 1"
+      "name": "ZXYROO"
     },
     {
       "hwid": "sodium_1234567890abcdef1234567890abcdef",
