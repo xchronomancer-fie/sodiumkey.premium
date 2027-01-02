@@ -59,6 +59,14 @@
       "name": "kiluanexpro"
     },
     {
+      "hwid": "sodium_b238990ce14f27d804c18c859c0949da",
+      "key": "trial_a0afaa47a8a4483eab0bb63bde5cd62c",
+      "status": true,
+      "expires": "2027-01-02",
+      "tier": "PREMIUM",
+      "name": "TRIAL"
+    },
+    {
       "hwid": "sodium_da9e304a11658c815b33c904d8f795b1",
       "key": "free",
       "status": true,
