@@ -51,6 +51,14 @@
       "name": "ken"
     },
     {
+      "hwid": "sodium_7bec68319913d22a4835be99f53ed514",
+      "key": "premium_679ee105d2234f23917ba727eaf119fa",
+      "status": true,
+      "expires": "2027-01-12",
+      "tier": "PREMIUM",
+      "name": "kiluanexpro"
+    },
+    {
       "hwid": "sodium_da9e304a11658c815b33c904d8f795b1",
       "key": "free",
       "status": true,
