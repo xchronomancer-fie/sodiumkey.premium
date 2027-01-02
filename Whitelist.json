@@ -67,12 +67,44 @@
       "name": "Rizky"
     },
     {
-      "hwid": "sodium_b238990ce14f27d804c18c859c0949da",
-      "key": "trial_a0afaa47a8a4483eab0bb63bde5cd62c",
+      "hwid": "sodium_",
+      "key": "premium_b4b304ae36fc4e58b539c3b89825a935",
       "status": true,
-      "expires": "2027-01-02",
+      "expires": "2027-01-12",
       "tier": "PREMIUM",
-      "name": "TRIAL"
+      "name": ""
+    },
+    {
+      "hwid": "sodium_",
+      "key": "premium_c356491e-9ee34ebcaabd778f6a7616f7",
+      "status": true,
+      "expires": "2027-01-12",
+      "tier": "PREMIUM",
+      "name": ""
+    },
+    {
+      "hwid": "sodium_",
+      "key": "premium_a03d1d5a4b6f4f62b43d58b3335fa2d4",
+      "status": true,
+      "expires": "2027-01-12",
+      "tier": "PREMIUM",
+      "name": ""
+    },
+    {
+      "hwid": "sodium_",
+      "key": "premium_ad9f25885e8a4c679a7b3682825b79da",
+      "status": true,
+      "expires": "2027-01-12",
+      "tier": "PREMIUM",
+      "name": ""
+    },
+    {
+      "hwid": "sodium_",
+      "key": "premium_649294dbdddf419fbac0b3dcc46cf682",
+      "status": true,
+      "expires": "2027-01-12",
+      "tier": "PREMIUM",
+      "name": ""
     },
     {
       "hwid": "sodium_da9e304a11658c815b33c904d8f795b1",
