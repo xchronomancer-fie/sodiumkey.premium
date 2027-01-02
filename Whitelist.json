@@ -117,9 +117,9 @@
     {
       "key": "SOD",
       "status": true,
-      "expires": "9999-01-01",
-      "tier": "PREMIUM Lifetime",
-      "name": "Sodium Owner"
+      "expires": "9999-99-99",
+      "tier": "PREMIUM – Lifetime",
+      "name": "Sodium Owner Access"
     }
   ]
 }
