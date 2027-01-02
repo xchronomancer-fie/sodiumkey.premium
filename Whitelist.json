@@ -59,6 +59,14 @@
       "name": "kiluanexpro"
     },
     {
+      "hwid": "sodium_c4527ea24c2f0d6e1a429df19f431639",
+      "key": "premium_4936eeadf14c42b196c333b83d8830de",
+      "status": true,
+      "expires": "2027-01-05",
+      "tier": "PREMIUM",
+      "name": "Rizky"
+    },
+    {
       "hwid": "sodium_b238990ce14f27d804c18c859c0949da",
       "key": "trial_a0afaa47a8a4483eab0bb63bde5cd62c",
       "status": true,
