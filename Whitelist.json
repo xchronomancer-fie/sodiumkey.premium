@@ -107,12 +107,12 @@
       "name": ""
     },
     {
-      "hwid": "sodium_da9e304a11658c815b33c904d8f795b1",
-      "key": "free",
+      "hwid": "sodium_",
+      "key": "premium_60340fdf94e64e9bbf180a07cb9cd20a",
       "status": true,
-      "expires": "2027-01-02",
+      "expires": "2027-01-12",
       "tier": "PREMIUM",
-      "name": "Free"
+      "name": ""
     },
     {
       "key": "SOD",
